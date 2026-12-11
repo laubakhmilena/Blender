@@ -1,8 +1,22 @@
-# Blender
+# Портфолио 3D-моделей · Blender
 
-Мои проекты в Blender: модели, сцены и результаты работы. У каждого проекта своя папка с файлом Blender, скринами и описанием.
+Рендеры, исходные сцены отдельных учебных работ и записи анимаций.
 
-## Проекты
+## Crossroads: Two Fates
+
+Модели персонажей и окружения для сказочной игры. В каждой папке есть рендеры с разных ракурсов и существующая анимация, если она создана. Характер работ отмечен: рендер Blender, проба движения или рабочая версия.
+
+| Персонажи | Окружение |
+| --- | --- |
+| [Иван-царевич](crossroads-two-fates/characters/ivan/) | [Избушка](crossroads-two-fates/environment/walking-hut/) |
+| [Баба-яга](crossroads-two-fates/characters/yaga/) | [Камень-указатель](crossroads-two-fates/environment/stone-signpost/) |
+| [Серый волк](crossroads-two-fates/characters/wolf/) | [Мистическое дерево](crossroads-two-fates/environment/mystic-tree/) |
+|   | [Осеннее дерево](crossroads-two-fates/environment/autumn-tree/) |
+
+[Промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Концепция и кадр Unity](https://github.com/laubakhmilena/laubakhmilena/blob/main/projects/crossroads-two-fates/README.md)
+
+## Самостоятельные работы
+
 
 ### [Замок](Замок/)
 
