@@ -14,6 +14,8 @@
 
 ## Анимация
 
+https://github.com/user-attachments/assets/69d51a2f-d721-497d-adcc-2786d6ba190b
+
 [Пробный прыжок, вид сбоку · MP4](animations/walking-hut-animation.mp4)
 
 Это запись просмотра Blender, не игровой ролик из релиза.

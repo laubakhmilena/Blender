@@ -14,6 +14,8 @@
 
 ## Анимация
 
+https://github.com/user-attachments/assets/1f6cb356-a3a5-438c-948a-d778838c91b6
+
 [Проба движения посохом · MP4](animations/yaga-animation.mp4)
 
 Это запись просмотра Blender, не игровой ролик из релиза.
