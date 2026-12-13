@@ -14,6 +14,8 @@
 
 ## Анимация
 
+https://github.com/user-attachments/assets/2791bb02-a04d-4cf3-ac6f-1085c59f5346
+
 [Пробная последовательность приключенческих движений · MP4](animations/ivan-animation.mp4)
 
 Это запись просмотра Blender, не игровой ролик из релиза.
