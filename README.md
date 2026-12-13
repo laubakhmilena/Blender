@@ -52,8 +52,22 @@
 
 ### Окружение
 
-- [Камень-указатель](crossroads-two-fates/environment/stone-signpost/README.md): руны, ракурсы и видео движения травы на ветру.
-- [Мистическое дерево](crossroads-two-fates/environment/mystic-tree/README.md): крона, корни и видео листопада.
-- [Осеннее дерево](crossroads-two-fates/environment/autumn-tree/README.md): ракурсы кроны и ствола, видео движения листьев.
+#### Камень-указатель
+
+<a href="crossroads-two-fates/environment/stone-signpost/README.md"><img width="58%" src="crossroads-two-fates/environment/stone-signpost/renders/stone-signpost.webp" alt="Камень-указатель: рабочий рендер Blender"></a>
+
+Мох и руны выделяют камень у развилки. На рендере ранняя версия с кристаллами; в тестовой сцене Unity r6 их уже нет. [Описание, ракурсы и видео](crossroads-two-fates/environment/stone-signpost/README.md).
+
+#### Мистическое дерево
+
+<a href="crossroads-two-fates/environment/mystic-tree/README.md"><img width="58%" src="crossroads-two-fates/environment/mystic-tree/renders/mystic-tree.webp" alt="Мистическое дерево: рабочий рендер Blender"></a>
+
+Дерево для сумеречной стороны леса. В карточке можно сравнить крону до и после листопада. [Описание, ракурсы и видео](crossroads-two-fates/environment/mystic-tree/README.md).
+
+#### Осеннее дерево
+
+<a href="crossroads-two-fates/environment/autumn-tree/README.md"><img width="58%" src="crossroads-two-fates/environment/autumn-tree/renders/autumn-tree.webp" alt="Осеннее дерево: рабочий рендер Blender"></a>
+
+Дерево для светлой стороны развилки. В карточке есть другие ракурсы и проба движения листьев. [Описание, ракурсы и видео](crossroads-two-fates/environment/autumn-tree/README.md).
 
 [Все модели Crossroads](crossroads-two-fates/README.md) · [Промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Концепция и кадр Unity](https://github.com/laubakhmilena/laubakhmilena/blob/main/projects/crossroads-two-fates/README.md)
