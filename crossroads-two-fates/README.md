@@ -5,6 +5,10 @@
 <a href="characters/ivan/README.md"><img width="42%" src="characters/ivan/renders/ivan.webp" alt="Иван-царевич: рабочий рендер Blender"></a>
 <a href="environment/walking-hut/README.md"><img width="42%" src="environment/walking-hut/renders/walking-hut.webp" alt="Избушка на курьих ножках: рабочий рендер Blender"></a>
 
+## Быстрые ссылки
+
+[Открыть сайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Галерея](https://laubakhmilena.github.io/crossroads-two-fates/#gallery) · [Дневник разработки](https://laubakhmilena.github.io/crossroads-two-fates/#journal) · [Все модели Blender](../README.md)
+
 ## Персонажи и спутники
 
 | Модель | Что посмотреть | Движение |
@@ -22,4 +26,3 @@
 | [Мистическое дерево](environment/mystic-tree/README.md) | Вид с листвой и после листопада, корни | [Проба листопада · MP4](environment/mystic-tree/animations/mystic-tree-animation.mp4) |
 | [Осеннее дерево](environment/autumn-tree/README.md) | Ракурсы кроны, ствола и основания | [Движение листьев · MP4](environment/autumn-tree/animations/autumn-tree-animation.mp4) |
 
-[Промосайт и галерея](https://laubakhmilena.github.io/crossroads-two-fates/#gallery) · [Дневник разработки](https://laubakhmilena.github.io/crossroads-two-fates/#journal) · [Все работы в Blender](../README.md)
